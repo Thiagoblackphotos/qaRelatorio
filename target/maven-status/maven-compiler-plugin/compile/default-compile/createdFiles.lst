@@ -1,0 +1,5 @@
+src\main\java\Main.class
+src\main\java\TicketReader.class
+src\main\java\WordGenerator.class
+src\main\java\PromptBuilder.class
+src\main\java\IAClient.class
